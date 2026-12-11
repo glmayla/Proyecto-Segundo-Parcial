@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0ebf5">
+  <meta name="description" content="Palabras de motivación para cuidar de ti y volver a elegirte.">
+  <title>Volver a mí — Motivación</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body class="motivation-body">
+  <header class="site-header">
+    <a class="brand" href="./index.html">volver<span>a</span>mí</a>
+    <span class="step-indicator">03 <span>/</span> 03</span>
+  </header>
+
+  <main class="motivation-page">
+    <section class="motivation-content">
+      <p class="eyebrow">Página 3 · Un recordatorio para ti</p>
+      <h1>No tienes que hacerte pequeña para que te quieran.</h1>
+      <p class="intro">Mereces un amor que te permita ser tú, hablar con honestidad y sentirte segura. Y mereces paciencia contigo mientras sanas.</p>
+
+      <div class="affirmations">
+        <p><span aria-hidden="true">✦</span> Mi voz y mis límites importan.</p>
+        <p><span aria-hidden="true">✦</span> Puedo empezar de nuevo, a mi propio ritmo.</p>
+        <p><span aria-hidden="true">✦</span> Pedir apoyo también es ser valiente.</p>
+        <p><span aria-hidden="true">✦</span> Merezco cariño, respeto y tranquilidad.</p>
+      </div>
+
+      <p class="closing-message">Elige cuidarte hoy. Un paso pequeño también es un comienzo.</p>
+      <a class="button" href="./index.html">Volver al inicio <span aria-hidden="true">↺</span></a>
+      <a class="text-link restart-link" href="./historias.html">Volver a leer las historias</a>
+
+      <section class="share-story" aria-labelledby="share-story-title">
+        <p class="eyebrow">Si quieres compartir</p>
+        <h2 id="share-story-title">Tu historia también merece ser escuchada.</h2>
+        <p class="share-intro">Puedes escribir lo que quieras compartir. No estás sola, y no tienes que contar más de lo que te haga sentir cómoda.</p>
+        <p class="privacy-note" id="privacy-note">Este espacio es una demostración: lo que escribas no se envía a nadie ni se guarda.</p>
+        <form id="story-form" aria-describedby="privacy-note">
+          <label for="story-text">Tu historia</label>
+          <textarea id="story-text" name="story" rows="5" maxlength="2000" placeholder="Escribe aquí, solo si te sientes cómoda..." required></textarea>
+          <button class="button" type="submit">Compartir mi historia <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="story-status" id="story-status" role="status" aria-live="polite"></p>
+
+        <div class="hug-response" id="hug-response" hidden>
+          <h2>No estás sola.</h2>
+          <p>Gracias por confiar. Mereces que te escuchen con respeto y cariño.</p>
+          <div class="hug-stage" role="img" aria-label="Ilustración tridimensional de dos mujeres abrazándose">
+            <svg class="hug-illustration" viewBox="0 0 560 390" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="warmDress" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#f2a0a9"/>
+                  <stop offset=".52" stop-color="#d65b72"/>
+                  <stop offset="1" stop-color="#9f405c"/>
+                </linearGradient>
+                <linearGradient id="coolDress" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#c5b2da"/>
+                  <stop offset=".55" stop-color="#88739e"/>
+                  <stop offset="1" stop-color="#594866"/>
+                </linearGradient>
+                <linearGradient id="warmSkin" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#ffd4bb"/>
+                  <stop offset="1" stop-color="#d98f79"/>
+                </linearGradient>
+                <linearGradient id="coolSkin" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#f2c5a6"/>
+                  <stop offset="1" stop-color="#c57f6d"/>
+                </linearGradient>
+                <linearGradient id="warmHair" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#593c45"/>
+                  <stop offset="1" stop-color="#241e2a"/>
+                </linearGradient>
+                <linearGradient id="coolHair" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#67516c"/>
+                  <stop offset="1" stop-color="#2e2839"/>
+                </linearGradient>
+                <radialGradient id="hugGlow">
+                  <stop offset="0" stop-color="#fff5f1"/>
+                  <stop offset="1" stop-color="#eadced"/>
+                </radialGradient>
+                <filter id="softShadow" x="-30%" y="-30%" width="160%" height="170%">
+                  <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+                  <feOffset dy="9"/>
+                  <feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer>
+                  <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <ellipse cx="280" cy="340" rx="190" ry="26" fill="#705b77" opacity=".14"/>
+              <circle cx="280" cy="185" r="155" fill="url(#hugGlow)" opacity=".8"/>
+              <g filter="url(#softShadow)">
+                <path d="M170 181 C130 189 106 224 99 278 L88 359 L303 359 L291 244 C286 203 251 177 216 175Z" fill="url(#warmDress)"/>
+                <path d="M344 177 C307 180 277 207 270 245 L257 359 L473 359 L456 272 C447 221 413 184 376 176Z" fill="url(#coolDress)"/>
+                <path d="M171 229 C184 282 236 300 301 289 C339 282 371 255 390 216" fill="none" stroke="url(#warmSkin)" stroke-width="36" stroke-linecap="round"/>
+                <path d="M420 229 C401 282 349 304 287 291 C247 283 209 268 179 242" fill="none" stroke="url(#coolSkin)" stroke-width="31" stroke-linecap="round"/>
+                <path d="M177 123 C169 84 190 44 227 41 C271 39 292 72 286 116 C282 153 261 181 231 181 C200 181 182 154 177 123Z" fill="url(#warmHair)"/>
+                <ellipse cx="229" cy="111" rx="39" ry="51" fill="url(#warmSkin)"/>
+                <path d="M190 99 C188 61 211 47 239 52 C264 56 276 75 270 96 C256 80 239 77 219 82 C210 85 201 93 190 99Z" fill="url(#warmHair)"/>
+                <path d="M284 117 C278 78 298 45 335 43 C373 41 396 71 390 111 C385 151 365 179 335 179 C306 179 289 151 284 117Z" fill="url(#coolHair)"/>
+                <ellipse cx="337" cy="111" rx="39" ry="51" fill="url(#coolSkin)"/>
+                <path d="M299 96 C299 62 321 48 349 53 C370 57 383 73 380 96 C364 80 345 77 326 82 C316 85 307 91 299 96Z" fill="url(#coolHair)"/>
+                <path d="M202 126 Q212 132 221 127" fill="none" stroke="#67464b" stroke-width="3" stroke-linecap="round"/>
+                <path d="M322 126 Q332 132 341 127" fill="none" stroke="#67464b" stroke-width="3" stroke-linecap="round"/>
+                <path d="M227 146 Q235 151 243 145" fill="none" stroke="#a95762" stroke-width="3" stroke-linecap="round"/>
+                <path d="M343 146 Q351 151 359 145" fill="none" stroke="#a95762" stroke-width="3" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Un paso a la vez. A tu ritmo.</span>
+    <span>Gracias por estar aquí.</span>
+  </footer>
+</body>
+</html>
